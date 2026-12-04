@@ -1,0 +1,1010 @@
+{
+  "method": "Independent visual review of reserved full resolution live JPEGs; CNN predictions opened only after manual bay labels were locked. Repeated views of one evening on the same camera.",
+  "source": "https://live.ucv.co.jp/parking.html",
+  "layoutSha256": "8b33ca07b481022ddab01b1160190d60a963c5e34c3dc194729e73ddb050f2ee",
+  "modelSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+  "inferenceCodeSha256": "081499f90dc67901ea4c969100e935ea474f55e0673167a50afeb1edda4d0b55",
+  "registeredBays": 95,
+  "observableBays": 94,
+  "unobservableBays": [
+    "U95"
+  ],
+  "scoring": "A fixed camera exclusion is counted separately as unobservable. The original blind human labels are preserved. Occupancy comparisons use only visually verifiable observable bays.",
+  "frames": [
+    {
+      "sha256": "55a97187c969d714733a616293ac9b63c833114b33603a7a410610b44a9674d7",
+      "sourceModified": "2026-11-22T08:53:01+00:00",
+      "visualLabelsSha256": "44da11a2c153f82129843f51e445a5181ffb4c98b6291d2550c80377a09763af",
+      "summary": {
+        "registered": 95,
+        "observable": 94,
+        "visuallyVerifiable": 73,
+        "correct": 58,
+        "cnnAbstentionsOnVerifiable": 14,
+        "visuallyUnclear": 21,
+        "falseVacant": 1,
+        "unobservable": 1
+      },
+      "bays": [
+        {
+          "id": "U01",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U02",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U03",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U04",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U05",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U06",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U07",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U08",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U09",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U10",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U11",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U12",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U13",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U14",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U15",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U16",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U17",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U18",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U19",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U20",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U21",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U22",
+          "visual": "occupied",
+          "model": "unknown"
+        },
+        {
+          "id": "U23",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U24",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U25",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U26",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U27",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U28",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U29",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U30",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U31",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U32",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U33",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U34",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U35",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U36",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U37",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U38",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U39",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U40",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U41",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U42",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U43",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U44",
+          "visual": "occupied",
+          "model": "unknown"
+        },
+        {
+          "id": "U45",
+          "visual": "unclear",
+          "model": "vacant"
+        },
+        {
+          "id": "U46",
+          "visual": "unclear",
+          "model": "occupied"
+        },
+        {
+          "id": "U47",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U48",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U49",
+          "visual": "unclear",
+          "model": "occupied"
+        },
+        {
+          "id": "U50",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U51",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U52",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U53",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U54",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U55",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U56",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U57",
+          "visual": "unclear",
+          "model": "vacant"
+        },
+        {
+          "id": "U58",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U59",
+          "visual": "occupied",
+          "model": "vacant"
+        },
+        {
+          "id": "U60",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U61",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U62",
+          "visual": "occupied",
+          "model": "unknown"
+        },
+        {
+          "id": "U63",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U64",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U65",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U66",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U67",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U68",
+          "visual": "occupied",
+          "model": "unknown"
+        },
+        {
+          "id": "U69",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U70",
+          "visual": "unclear",
+          "model": "vacant"
+        },
+        {
+          "id": "U71",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U72",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U73",
+          "visual": "unclear",
+          "model": "vacant"
+        },
+        {
+          "id": "U74",
+          "visual": "unclear",
+          "model": "occupied"
+        },
+        {
+          "id": "U75",
+          "visual": "unclear",
+          "model": "vacant"
+        },
+        {
+          "id": "U76",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U77",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U78",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U79",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U80",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U81",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U82",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U83",
+          "visual": "occupied",
+          "model": "unknown"
+        },
+        {
+          "id": "U84",
+          "visual": "unclear",
+          "model": "occupied"
+        },
+        {
+          "id": "U85",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U86",
+          "visual": "unclear",
+          "model": "occupied"
+        },
+        {
+          "id": "U87",
+          "visual": "unclear",
+          "model": "occupied"
+        },
+        {
+          "id": "U88",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U89",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U90",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U91",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U92",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U93",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U94",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U95",
+          "visual": "unclear",
+          "model": "unobservable"
+        }
+      ]
+    },
+    {
+      "sha256": "10b260e1e71536bc025444b9510ffebe484a57d1a23a284f333a5dd53cc13876",
+      "sourceModified": "2026-11-22T08:56:02+00:00",
+      "visualLabelsSha256": "b062188db729206af21fc5721bef7fac20adefdfb0e844a1f12daf3c044afbc2",
+      "summary": {
+        "registered": 95,
+        "observable": 94,
+        "visuallyVerifiable": 73,
+        "correct": 59,
+        "cnnAbstentionsOnVerifiable": 13,
+        "visuallyUnclear": 21,
+        "falseVacant": 1,
+        "unobservable": 1
+      },
+      "bays": [
+        {
+          "id": "U01",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U02",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U03",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U04",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U05",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U06",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U07",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U08",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U09",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U10",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U11",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U12",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U13",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U14",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U15",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U16",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U17",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U18",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U19",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U20",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U21",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U22",
+          "visual": "occupied",
+          "model": "unknown"
+        },
+        {
+          "id": "U23",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U24",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U25",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U26",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U27",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U28",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U29",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U30",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U31",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U32",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U33",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U34",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U35",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U36",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U37",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U38",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U39",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U40",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U41",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U42",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U43",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U44",
+          "visual": "occupied",
+          "model": "unknown"
+        },
+        {
+          "id": "U45",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U46",
+          "visual": "unclear",
+          "model": "occupied"
+        },
+        {
+          "id": "U47",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U48",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U49",
+          "visual": "unclear",
+          "model": "occupied"
+        },
+        {
+          "id": "U50",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U51",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U52",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U53",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U54",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U55",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U56",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U57",
+          "visual": "unclear",
+          "model": "vacant"
+        },
+        {
+          "id": "U58",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U59",
+          "visual": "occupied",
+          "model": "vacant"
+        },
+        {
+          "id": "U60",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U61",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U62",
+          "visual": "occupied",
+          "model": "unknown"
+        },
+        {
+          "id": "U63",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U64",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U65",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U66",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U67",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U68",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U69",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U70",
+          "visual": "unclear",
+          "model": "vacant"
+        },
+        {
+          "id": "U71",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U72",
+          "visual": "unclear",
+          "model": "vacant"
+        },
+        {
+          "id": "U73",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U74",
+          "visual": "unclear",
+          "model": "occupied"
+        },
+        {
+          "id": "U75",
+          "visual": "unclear",
+          "model": "vacant"
+        },
+        {
+          "id": "U76",
+          "visual": "unclear",
+          "model": "unknown"
+        },
+        {
+          "id": "U77",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U78",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U79",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U80",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U81",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U82",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U83",
+          "visual": "occupied",
+          "model": "unknown"
+        },
+        {
+          "id": "U84",
+          "visual": "unclear",
+          "model": "occupied"
+        },
+        {
+          "id": "U85",
+          "visual": "occupied",
+          "model": "occupied"
+        },
+        {
+          "id": "U86",
+          "visual": "unclear",
+          "model": "occupied"
+        },
+        {
+          "id": "U87",
+          "visual": "unclear",
+          "model": "occupied"
+        },
+        {
+          "id": "U88",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U89",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U90",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U91",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U92",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U93",
+          "visual": "vacant",
+          "model": "vacant"
+        },
+        {
+          "id": "U94",
+          "visual": "vacant",
+          "model": "unknown"
+        },
+        {
+          "id": "U95",
+          "visual": "unclear",
+          "model": "unobservable"
+        }
+      ]
+    }
+  ],
+  "total": {
+    "registered": 190,
+    "observable": 188,
+    "unobservable": 2,
+    "visuallyVerifiable": 146,
+    "visuallyUnclear": 42,
+    "correct": 117,
+    "falseVacant": 2,
+    "falseOccupied": 0,
+    "cnnAbstentionsOnVerifiable": 27
+  }
+}

@@ -1,0 +1,874 @@
+{
+  "reviewedUTC": "2026-11-22T10:40:17.337282+00:00",
+  "targets": [
+    "U89",
+    "U94"
+  ],
+  "method": "Separate original JPEG crops and the four projected bay corners were inspected before consulting predictions. Before and after use identical source pixels and camera registration. For the eight development scenes the frozen full-scene CNN detections were replayed through the complete before/after bay matcher including any bay-specific zooms; the four existing capture replays matched the prior 95-bay states exactly. The five held-out after results and the additional live check use the full production image-to-result entrypoint. Each stage was compared for every bay on each frame.",
+  "limitations": "Small single-camera check. All five held-out images and the additional live frame show both spaces vacant. The only occupied examples (U89 twice, U94 once) are in development observations. Two evening holdouts are three minutes apart. Occupancy accuracy on new parked vehicles has not been established.",
+  "beforeInferenceSha256": "57baacc4bd36b64796089ac3deb64f86b525d155442464c146c56a6fc820cfec",
+  "afterFileSha256": {
+    "src/ueda_model.py": "0bc41c72ef16fb74407bb4bad552522cb81495d65565da4716a69ccf349c24b8",
+    "src/marked_bays.py": "68e108b8642ae591851ed53076bb5759b9281f45b614639de03c10d0b124af63",
+    "src/archive_layout.py": "03b40c5b3037f9b3f694abf544999ac0c67cb279fb273b21c8f63a058e325ee5",
+    "src/edge_bay.py": "3d9b130845af0474b73869846644123b0d11b9f429ac353a7779319237efb40d",
+    "src/pavement.py": "2038621fd6c683eeb678e662cb0a679eba7929e170b71cafb5ae9c95bd9cbbfa",
+    "data/ueda-layout.json": "4e2d48ac0555be1127a6c3286a2accc6f7c4581c94ce125f11be42b8d22ec7b7",
+    "model/ueda-floor-marks.png": "0f26ecea0a81a0f99c4c450be11feabe664c502a90490ab15131b7e29ce25f8a",
+    "model/ueda-yolox.onnx": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+    "model/ueda-u95-mark.png": "1351aa32f3fc0a96a9024710ebc305d5c72f28d1f8d0ba80ee4c587932389bc3"
+  },
+  "labelsSha256": {
+    "archiveAndDevelopment": "b4c993ee2cd08f789921bd2a42de60c06b21e1ea131bf47453e8b2cc36e65e99",
+    "additionalLive": "ae147e254456fbf8e83b5ff50bf26e3d92bac6fcc76867590b0b9c6630008934"
+  },
+  "visualLabelLockUTC": {
+    "archiveAndDevelopment": "2026-11-22T10:32:10.990699+00:00",
+    "additionalLive": "2026-11-22T10:34:01.132830+00:00"
+  },
+  "frames": [
+    {
+      "id": "site_alert",
+      "partition": "development",
+      "source": "https://live.ucv.co.jp/image/2025/ai-alert.jpg",
+      "originalSha256": "57255a8f4236963e57b60e616df835eaebdd2bdce831c77ae64ca6267828777c",
+      "cases": {
+        "U89": {
+          "visual": "occupied",
+          "visualEvidence": "Dark van has both wheel-contact points between the street-front painted lines.",
+          "before": {
+            "state": "occupied",
+            "evidence": "서로 다른 확대 영상 5개에서 같은 칸에 차량이 검출됐습니다.",
+            "vehicleScore": 0.8578,
+            "vehicleBox": [
+              300,
+              729,
+              455,
+              822
+            ]
+          },
+          "after": {
+            "state": "occupied",
+            "evidence": "서로 다른 확대 영상 5개에서 같은 칸에 차량이 검출됐습니다.",
+            "vehicleScore": 0.8578,
+            "vehicleBox": [
+              300,
+              729,
+              455,
+              822
+            ],
+            "markCorrelation": 0.046
+          }
+        },
+        "U94": {
+          "visual": "occupied",
+          "visualEvidence": "Silver compact car sits on the right building-side marked pad and covers its center symbol.",
+          "before": {
+            "state": "occupied",
+            "evidence": "서로 다른 확대 영상 5개에서 같은 칸에 차량이 검출됐습니다.",
+            "vehicleScore": 0.8825,
+            "vehicleBox": [
+              1771,
+              648,
+              1863,
+              723
+            ]
+          },
+          "after": {
+            "state": "occupied",
+            "evidence": "서로 다른 확대 영상 5개에서 같은 칸에 차량이 검출됐습니다.",
+            "vehicleScore": 0.8825,
+            "vehicleBox": [
+              1771,
+              648,
+              1863,
+              723
+            ],
+            "markCorrelation": 0.255
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20251211160303",
+      "partition": "development",
+      "source": "https://web.archive.org/web/20251211160303id_/https://live.ucv.co.jp/img/uedashi2.jpg",
+      "originalSha256": "a491d5016acbe41bc878cccfacde5fefc1b402f0b30ef74edf511d0e8831299a",
+      "cases": {
+        "U89": {
+          "visual": "vacant",
+          "visualEvidence": "Street-front pad is open between its dividers; its central floor marking is visible.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 전용면 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 1.0,
+            "markBox": [
+              365,
+              787,
+              438,
+              819
+            ]
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "Open central wheelchair marking and clear asphalt between the neighboring hatched zones.",
+          "before": {
+            "state": "occupied",
+            "evidence": "서로 다른 확대 영상 2개에서 같은 칸에 차량이 검출됐습니다.",
+            "vehicleScore": 0.4275,
+            "vehicleBox": [
+              1735,
+              658,
+              1834,
+              715
+            ]
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "차량 후보 상자 안에 휠체어 표식이 그대로 드러나 있고 양옆의 노면도 보입니다.",
+            "markCorrelation": 1.0,
+            "markBox": [
+              1782,
+              694,
+              1832,
+              715
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20260221103214",
+      "partition": "development",
+      "source": "https://web.archive.org/web/20260221103214id_/https://live.ucv.co.jp/img/uedashi2.jpg",
+      "originalSha256": "5309fa4f3d080ebf87579d1c7a24622f111e64b15064a84bc47784947dbb5161",
+      "cases": {
+        "U89": {
+          "visual": "occupied",
+          "visualEvidence": "Dark car is centered on the street-front pad; headlamps and wheels are visible.",
+          "before": {
+            "state": "occupied",
+            "evidence": "서로 다른 확대 영상 5개에서 같은 칸에 차량이 검출됐습니다.",
+            "vehicleScore": 0.8094,
+            "vehicleBox": [
+              286,
+              738,
+              476,
+              827
+            ]
+          },
+          "after": {
+            "state": "occupied",
+            "evidence": "서로 다른 확대 영상 5개에서 같은 칸에 차량이 검출됐습니다.",
+            "vehicleScore": 0.8094,
+            "vehicleBox": [
+              286,
+              738,
+              476,
+              827
+            ],
+            "markCorrelation": 0.209
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "Central wheelchair pictogram and the surrounding asphalt are exposed.",
+          "before": {
+            "state": "unknown",
+            "reason": "차량 후보의 점수 또는 같은 칸에 배정된 검출 횟수가 부족합니다.",
+            "vehicleScore": 0.3402,
+            "vehicleBox": [
+              1721,
+              660,
+              1846,
+              723
+            ]
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "차량 후보 상자 안에 휠체어 표식이 그대로 드러나 있고 양옆의 노면도 보입니다.",
+            "markCorrelation": 0.946,
+            "markBox": [
+              1782,
+              694,
+              1832,
+              715
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20260510003511",
+      "partition": "development",
+      "source": "https://web.archive.org/web/20260510003511id_/https://live.ucv.co.jp/img/uedashi2.jpg",
+      "originalSha256": "45640c70610a12f646b7bf83771aa0d0b1bdeaf50daffa0274a82ad31ee71142",
+      "cases": {
+        "U89": {
+          "visual": "vacant",
+          "visualEvidence": "Street-front pad is open between its dividers; its central floor marking is visible.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 전용면 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 1.0,
+            "markBox": [
+              365,
+              789,
+              438,
+              821
+            ]
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "Open central wheelchair marking and clear asphalt between the neighboring hatched zones.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 휠체어 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.795,
+            "markBox": [
+              1783,
+              694,
+              1833,
+              715
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20260720142129",
+      "partition": "development",
+      "source": "https://web.archive.org/web/20260720142129id_/https://live.ucv.co.jp/img/uedashi2.jpg",
+      "originalSha256": "dce37ad88b169b92c4a0578edf6e32f7fc61fd9aab9073709c54f34fca0f6eac",
+      "cases": {
+        "U89": {
+          "visual": "vacant",
+          "visualEvidence": "Street-front pad is open between its dividers; its central floor marking is visible.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 전용면 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.886,
+            "markBox": [
+              365,
+              790,
+              438,
+              822
+            ]
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "Open central wheelchair marking and clear asphalt between the neighboring hatched zones.",
+          "before": {
+            "state": "occupied",
+            "evidence": "차량 검출 상자의 접지점이 이 칸 안에 있습니다.",
+            "vehicleScore": 0.3649,
+            "vehicleBox": [
+              1724,
+              662,
+              1851,
+              724
+            ]
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "차량 후보 상자 안에 휠체어 표식이 그대로 드러나 있고 양옆의 노면도 보입니다.",
+            "markCorrelation": 0.885,
+            "markBox": [
+              1783,
+              695,
+              1833,
+              716
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20240302134004",
+      "partition": "development",
+      "source": "https://web.archive.org/web/20240302134004id_/http://www2.ueda.ne.jp/~live_2/docs/uedashi.jpg",
+      "originalSha256": "b44f197c71f62224d504659460e4ed86938cde49e013eb90dd8623511dcbcc02",
+      "cases": {
+        "U89": {
+          "visual": "vacant",
+          "visualEvidence": "Street-front pad is open between its dividers; its central floor marking is visible.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 전용면 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.767,
+            "markBox": [
+              341,
+              799,
+              414,
+              831
+            ]
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "Open central wheelchair marking and clear asphalt between the neighboring hatched zones.",
+          "before": {
+            "state": "unknown",
+            "reason": "차량 후보의 점수 또는 같은 칸에 배정된 검출 횟수가 부족합니다.",
+            "vehicleScore": 0.2515,
+            "vehicleBox": [
+              1700,
+              671,
+              1815,
+              729
+            ]
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "차량 후보 상자 안에 휠체어 표식이 그대로 드러나 있고 양옆의 노면도 보입니다.",
+            "markCorrelation": 0.912,
+            "markBox": [
+              1760,
+              701,
+              1810,
+              722
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20250211094339",
+      "partition": "development",
+      "source": "https://web.archive.org/web/20250211094339id_/http://www2.ueda.ne.jp/~live_2/docs/uedashi.jpg",
+      "originalSha256": "b80a197dea867950c0a7b5981749e08d33b23457a89d73b01e1079a7fd7c3ffa",
+      "cases": {
+        "U89": {
+          "visual": "vacant",
+          "visualEvidence": "Street-front pad is open between its dividers; its central floor marking is visible.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 전용면 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.819,
+            "markBox": [
+              364,
+              789,
+              437,
+              821
+            ]
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "Open central wheelchair marking and clear asphalt between the neighboring hatched zones.",
+          "before": {
+            "state": "occupied",
+            "evidence": "차량 검출 상자의 접지점이 이 칸 안에 있습니다.",
+            "vehicleScore": 0.3831,
+            "vehicleBox": [
+              1724,
+              665,
+              1839,
+              726
+            ]
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "차량 후보 상자 안에 휠체어 표식이 그대로 드러나 있고 양옆의 노면도 보입니다.",
+            "markCorrelation": 0.909,
+            "markBox": [
+              1782,
+              697,
+              1832,
+              718
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20261122-084501Z",
+      "partition": "development",
+      "source": "https://live.ucv.co.jp/img/uedashi2.jpg",
+      "originalSha256": "ece1c201244b638db79eb6668b9744713b8dd8b26c4538bf7703f7e43e708246",
+      "cases": {
+        "U89": {
+          "visual": "vacant",
+          "visualEvidence": "Street-front pad is open between its dividers; its central floor marking is visible.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 전용면 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.877,
+            "markBox": [
+              405,
+              787,
+              477,
+              818
+            ]
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "Open central wheelchair marking and clear asphalt between the neighboring hatched zones.",
+          "before": {
+            "state": "unknown",
+            "reason": "차량 후보의 점수 또는 같은 칸에 배정된 검출 횟수가 부족합니다.",
+            "vehicleScore": 0.2416,
+            "vehicleBox": [
+              1734,
+              664,
+              1865,
+              724
+            ]
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "차량 후보 상자 안에 휠체어 표식이 그대로 드러나 있고 양옆의 노면도 보입니다.",
+            "markCorrelation": 0.863,
+            "markBox": [
+              1794,
+              696,
+              1843,
+              717
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20260609015644",
+      "partition": "holdout",
+      "source": "https://web.archive.org/web/20260609015644id_/https://live.ucv.co.jp/img/uedashi2.jpg",
+      "originalSha256": "7e88bd96ad508c19168868639ae88fc7e2806713dad4f4b2133a8116f0b834f7",
+      "cases": {
+        "U89": {
+          "visual": "vacant",
+          "visualEvidence": "Street-front pad is open between its dividers; its central floor marking is visible.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 전용면 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.94,
+            "markBox": [
+              365,
+              789,
+              438,
+              821
+            ]
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "The wheelchair pictogram is exposed. Parked vehicle to the right is across the hatched divider.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 휠체어 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.839,
+            "markBox": [
+              1783,
+              695,
+              1833,
+              716
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20240421230447",
+      "partition": "holdout",
+      "source": "https://web.archive.org/web/20240421230447id_/http://www2.ueda.ne.jp/~live_2/docs/uedashi.jpg",
+      "originalSha256": "bf352dece31d83c852dce0dfc279176b848d9772cacfc97e646e7e4e92c49f2f",
+      "cases": {
+        "U89": {
+          "visual": "vacant",
+          "visualEvidence": "Street-front pad is open between its dividers; its central floor marking is visible.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "markCorrelation": 0.897
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "The central wheelchair pictogram is visible. Vehicle at the left edge is in the aisle/adjacent area.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 휠체어 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.823,
+            "markBox": [
+              1760,
+              700,
+              1810,
+              721
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20260905015133",
+      "partition": "holdout",
+      "source": "https://web.archive.org/web/20260905015133id_/https://live.ucv.co.jp/img/uedashi2.jpg",
+      "originalSha256": "d9ae40f2eab4e24a9679d1265458ad7f061d1e4fe31ff8278d4773d78d612327",
+      "cases": {
+        "U89": {
+          "visual": "vacant",
+          "visualEvidence": "Street-front pad is open between its dividers; its central floor marking is visible.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 전용면 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.888,
+            "markBox": [
+              404,
+              792,
+              476,
+              823
+            ]
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "Open central wheelchair marking and clear asphalt between the neighboring hatched zones.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 휠체어 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.814,
+            "markBox": [
+              1794,
+              702,
+              1843,
+              723
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20261122-085301Z",
+      "partition": "holdout",
+      "source": "https://live.ucv.co.jp/img/uedashi2.jpg",
+      "originalSha256": "55a97187c969d714733a616293ac9b63c833114b33603a7a410610b44a9674d7",
+      "cases": {
+        "U89": {
+          "visual": "vacant",
+          "visualEvidence": "Street-front pad is open between its dividers; its central floor marking is visible.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 전용면 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.884,
+            "markBox": [
+              405,
+              787,
+              477,
+              818
+            ]
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "Open central wheelchair marking and clear asphalt between the neighboring hatched zones.",
+          "before": {
+            "state": "unknown",
+            "reason": "차량 후보의 점수 또는 같은 칸에 배정된 검출 횟수가 부족합니다.",
+            "vehicleScore": 0.1597,
+            "vehicleBox": [
+              1737,
+              665,
+              1854,
+              727
+            ]
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "차량 후보 상자 안에 휠체어 표식이 그대로 드러나 있고 양옆의 노면도 보입니다.",
+            "markCorrelation": 0.873,
+            "markBox": [
+              1794,
+              696,
+              1843,
+              717
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20261122-085602Z",
+      "partition": "holdout",
+      "source": "https://live.ucv.co.jp/img/uedashi2.jpg",
+      "originalSha256": "10b260e1e71536bc025444b9510ffebe484a57d1a23a284f333a5dd53cc13876",
+      "cases": {
+        "U89": {
+          "visual": "vacant",
+          "visualEvidence": "Street-front pad is open between its dividers; its central floor marking is visible.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 전용면 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.872,
+            "markBox": [
+              405,
+              787,
+              477,
+              818
+            ]
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "Open central wheelchair marking and clear asphalt between the neighboring hatched zones.",
+          "before": {
+            "state": "unknown",
+            "reason": "차량 후보의 점수 또는 같은 칸에 배정된 검출 횟수가 부족합니다.",
+            "vehicleScore": 0.2406,
+            "vehicleBox": [
+              1727,
+              663,
+              1854,
+              727
+            ]
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "차량 후보 상자 안에 휠체어 표식이 그대로 드러나 있고 양옆의 노면도 보입니다.",
+            "markCorrelation": 0.873,
+            "markBox": [
+              1794,
+              696,
+              1843,
+              717
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    },
+    {
+      "id": "20261122-103201Z",
+      "partition": "additionalLive",
+      "source": "https://live.ucv.co.jp/img/uedashi2.jpg",
+      "originalSha256": "c340c12fef457b8214e7bbff4a8ab9f47bf5efa22aad1e70d8d87661df4b3055",
+      "cases": {
+        "U89": {
+          "visual": "vacant",
+          "visualEvidence": "Painted central symbol, unobstructed pad and both dividers are visible.",
+          "before": {
+            "state": "vacant"
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "칸 중앙의 전용면 표식 전체와 양옆의 노면이 보입니다.",
+            "markCorrelation": 0.882,
+            "markBox": [
+              405,
+              787,
+              477,
+              818
+            ]
+          }
+        },
+        "U94": {
+          "visual": "vacant",
+          "visualEvidence": "Complete central wheelchair mark and neighboring crosshatching are exposed.",
+          "before": {
+            "state": "unknown",
+            "reason": "차량 후보의 점수 또는 같은 칸에 배정된 검출 횟수가 부족합니다.",
+            "vehicleScore": 0.1969,
+            "vehicleBox": [
+              1734,
+              665,
+              1846,
+              725
+            ]
+          },
+          "after": {
+            "state": "vacant",
+            "evidence": "차량 후보 상자 안에 휠체어 표식이 그대로 드러나 있고 양옆의 노면도 보입니다.",
+            "markCorrelation": 0.888,
+            "markBox": [
+              1794,
+              696,
+              1843,
+              717
+            ]
+          }
+        }
+      },
+      "otherBayStateChanges": []
+    }
+  ],
+  "summary": {
+    "development": {
+      "U89": {
+        "before": {
+          "correct": 8,
+          "abstained": 0,
+          "falseOccupied": 0,
+          "falseVacant": 0
+        },
+        "after": {
+          "correct": 8,
+          "abstained": 0,
+          "falseOccupied": 0,
+          "falseVacant": 0
+        }
+      },
+      "U94": {
+        "before": {
+          "correct": 2,
+          "abstained": 3,
+          "falseOccupied": 3,
+          "falseVacant": 0
+        },
+        "after": {
+          "correct": 8,
+          "abstained": 0,
+          "falseOccupied": 0,
+          "falseVacant": 0
+        }
+      }
+    },
+    "holdout": {
+      "U89": {
+        "before": {
+          "correct": 5,
+          "abstained": 0,
+          "falseOccupied": 0,
+          "falseVacant": 0
+        },
+        "after": {
+          "correct": 5,
+          "abstained": 0,
+          "falseOccupied": 0,
+          "falseVacant": 0
+        }
+      },
+      "U94": {
+        "before": {
+          "correct": 3,
+          "abstained": 2,
+          "falseOccupied": 0,
+          "falseVacant": 0
+        },
+        "after": {
+          "correct": 5,
+          "abstained": 0,
+          "falseOccupied": 0,
+          "falseVacant": 0
+        }
+      }
+    },
+    "additionalLive": {
+      "U89": {
+        "before": {
+          "correct": 1,
+          "abstained": 0,
+          "falseOccupied": 0,
+          "falseVacant": 0
+        },
+        "after": {
+          "correct": 1,
+          "abstained": 0,
+          "falseOccupied": 0,
+          "falseVacant": 0
+        }
+      },
+      "U94": {
+        "before": {
+          "correct": 0,
+          "abstained": 1,
+          "falseOccupied": 0,
+          "falseVacant": 0
+        },
+        "after": {
+          "correct": 1,
+          "abstained": 0,
+          "falseOccupied": 0,
+          "falseVacant": 0
+        }
+      }
+    }
+  },
+  "other93": {
+    "development": {
+      "compared": 744,
+      "changed": 0
+    },
+    "holdout": {
+      "compared": 465,
+      "changed": 0
+    },
+    "additionalLive": {
+      "compared": 93,
+      "changed": 0
+    }
+  },
+  "groundRuleSensitivityControl": {
+    "frame": "20261122-103201Z",
+    "bay": "U94",
+    "description": "Real image versus a synthetic copy with just the marking replaced by RGB [28,28,28]. The exact same prior vehicle proposals are supplied to the ground verification function; this is not an end-to-end vehicle detection or accuracy trial.",
+    "paintedRectangle": [
+      1788,
+      692,
+      1849,
+      721
+    ],
+    "realCorrelation": 0.888,
+    "realState": "vacant",
+    "maskedCorrelation": 0.115,
+    "maskedState": "unknown"
+  }
+}

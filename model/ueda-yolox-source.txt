@@ -1,0 +1,23 @@
+Model: YOLOX-S (FP32 ONNX), from the OpenCV Zoo.
+Authors: Megvii YOLOX team (original detector) and OpenCV Zoo contributors (ONNX distribution).
+License: Apache License, Version 2.0. See ueda-yolox-LICENSE.txt.
+
+Upstream release:
+https://huggingface.co/opencv/object_detection_yolox/tree/78c368f74ce73ee28fc7a1be418a598c71b58b52
+Unmodified weights, renamed locally to ueda-yolox.onnx:
+https://huggingface.co/opencv/object_detection_yolox/resolve/78c368f74ce73ee28fc7a1be418a598c71b58b52/object_detection_yolox_2022nov.onnx
+SHA-256: c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063
+Original filename: object_detection_yolox_2022nov.onnx
+Size: 35858002 bytes
+
+Model architecture, COCO training and original publication:
+https://github.com/Megvii-BaseDetection/YOLOX
+https://arxiv.org/abs/2107.08430
+
+OpenCV's reference demo for this specific model preprocesses images as RGB:
+https://huggingface.co/opencv/object_detection_yolox/blob/78c368f74ce73ee28fc7a1be418a598c71b58b52/demo.py
+https://huggingface.co/opencv/object_detection_yolox/blob/78c368f74ce73ee28fc7a1be418a598c71b58b52/yolox.py
+
+The project runs these pretrained weights locally on CPU for vehicle detection.
+Ueda-specific work comprises bay registration, inference at several image scales,
+matching detected vehicles to parking bays, and testing against manual observations.

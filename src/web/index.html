@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <base href="../../">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f5f3">
+  <title>우에다 시청 주차장 · 실시간 빈자리</title>
+  <link rel="stylesheet" href="src/web/ueda.css?v=12">
+  <script src="src/web/ueda.js?v=14" defer></script>
+</head>
+<body>
+  <header class="mast"><div class="wrap mast-row">
+    <div class="brand"><span class="sign" aria-hidden="true">P</span>주차장 빈자리 찾기</div>
+    <span class="source-tag">UCV 공식 카메라</span>
+  </div></header>
+  <main class="wrap">
+    <div class="headline">
+      <div><h1>우에다 시청 주차장</h1><p class="subtitle">일본 나가노현 우에다시 · 본청사 정면</p></div>
+      <div class="controls"><label><input id="auto" type="checkbox"> 1분마다 갱신</label><button id="refresh" type="button">최신 사진 받기</button></div>
+    </div>
+    <div class="frame-picker" role="group" aria-label="분석할 카메라 사진">
+      <button type="button" data-frame="live" aria-pressed="true">실시간</button>
+      <button type="button" class="sample" data-frame="morning" aria-pressed="false"><img src="data/ueda-history/morning.jpg" alt=""><span><b>맑은 아침</b><small>5월 10일 09:35</small></span></button>
+      <button type="button" class="sample" data-frame="day" aria-pressed="false"><img src="data/ueda-history/day.jpg" alt=""><span><b>혼잡한 낮</b><small>운영사 공개 사진</small></span></button>
+      <button type="button" class="sample" data-frame="night" aria-pressed="false"><img src="data/ueda-history/night.jpg" alt=""><span><b>한산한 밤</b><small>7월 20일 23:21</small></span></button>
+    </div>
+    <p id="notice" role="status" aria-live="polite">공식 카메라 사진을 받아 차량을 검출하고 있습니다.</p>
+    <div id="local-help" hidden>
+      <h2>실시간 분석 서버 실행</h2>
+      <p>프로젝트 폴더에서 <strong>우에다 주차장 실행.cmd</strong>를 더블클릭하면 사진 수신과 CNN 분석이 시작됩니다.</p>
+      <a href="http://127.0.0.1:8765/">실행 중인 주차장 화면 열기</a>
+    </div>
+    <div class="monitor">
+      <section class="camera" aria-label="우에다 시청 카메라와 CNN 분석">
+        <div class="toolbar">
+          <span class="feed-status" id="status" data-state="waiting"><i></i><span>연결 중</span></span>
+          <time id="timestamp">사진 갱신 시각 확인 중</time>
+        </div>
+        <div class="screen">
+          <img id="preview" alt="판정 전 우에다 주차장 공식 카메라 원본" hidden>
+          <svg id="scene" viewBox="0 0 1920 1080" role="img" aria-label="주차장 원본 사진과 분석 대상 주차 칸" hidden>
+            <image id="photo" width="1920" height="1080"></image>
+            <g id="vehicles"></g><g id="polygons"></g>
+          </svg>
+          <p id="placeholder">주차장 사진을 불러오는 중</p>
+        </div>
+        <div class="photo-controls">
+          <div class="toggles">
+            <label><input type="checkbox" id="show-bays" checked>주차 칸</label>
+            <label title="칸별 판정 전에 CNN이 차량으로 추정한 영역"><input type="checkbox" id="show-vehicles">CNN 차량 후보 상자</label>
+          </div>
+          <button id="show-example" type="button" hidden>U07 위치 확인</button>
+        </div>
+      </section>
+      <aside class="right" aria-label="주차 칸 판정">
+        <section class="count-card">
+          <h2 id="count-title">CNN이 추정한 빈자리</h2>
+          <div class="count"><strong id="vacant">—</strong><span>칸</span></div>
+          <dl class="counts">
+            <div><dt><i class="swatch taken"></i>주차 중</dt><dd id="occupied">—</dd></div>
+            <div><dt><i class="swatch unsure"></i>판정 보류</dt><dd id="unknown">—</dd></div>
+            <div class="total"><dt>CNN 판정 대상</dt><dd id="total">—</dd></div>
+          </dl>
+          <div id="review-tools" hidden>
+            <button id="review" type="button" hidden disabled>보류 칸 재분석 다시 시도</button>
+            <p id="review-summary" role="status"></p>
+            <div id="review-bays" aria-label="재분석으로 판정한 칸"></div>
+          </div>
+        </section>
+        <section class="bay-card">
+          <h2>칸별 판정</h2><p>칸 번호를 누르면 그 자리의 원본을 확대합니다.</p>
+          <div id="bay-grid" class="bay-grid" role="group" aria-label="확인할 주차 칸 선택"></div>
+          <p id="detail" aria-live="polite"></p>
+          <svg id="bay-crop" role="img" hidden aria-label="선택한 주차 칸의 원본 확대"></svg>
+        </section>
+      </aside>
+    </div>
+    <footer><span>사진 제공 · 우에다 케이블비전(UCV)</span><span>전용면을 포함한 차량 점유 기준</span></footer>
+    <noscript>실시간 판정을 보려면 브라우저에서 JavaScript를 켜 주세요.</noscript>
+  </main>
+</body>
+</html>

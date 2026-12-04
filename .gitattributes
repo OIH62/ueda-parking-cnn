@@ -1,0 +1,5 @@
+# 저장 사진의 분석 결과는 좌표 파일과 CNN 코드의 원본 바이트 해시로 검증한다.
+data/ueda-layout.json -text
+src/cnn/*.py -text
+data/ueda-history/inference.json text eol=lf
+*.cmd text eol=crlf

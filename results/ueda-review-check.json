@@ -1,0 +1,665 @@
+{
+  "method": "The first pass and the human labels were frozen before focused review. Inputs are original UCV camera JPEGs. Each reanalysis sees only the original pixels and the first-pass result. Every previously decided bay must remain identical.",
+  "scope": "Two direct live captures at 17:53 and 17:56 local and held-out archived June, April and September captures. On April and September we supplemented prior blind labels for 27 systematically selected bays by reviewing every remaining first-pass unknown before viewing focused results. Consecutive evening photographs may depict the same vehicle. Unclear observations are never counted as correct.",
+  "supplementalLabelLockUtc": "2026-11-22T10:48:48.878949+00:00",
+  "supplementalLabelsSha256": "86b2b68c2ce8db2d41a59803e42b771ec81ce2132ddd2edc1ffefc1fb307c94c",
+  "modelSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+  "baselineCodeSha256": "0bc41c72ef16fb74407bb4bad552522cb81495d65565da4716a69ccf349c24b8",
+  "focusedReviewCodeSha256": "9b467c23dc439d6932e4b06dc4c21d567b6654e090d9ecce8b60d7aa0df08692",
+  "frames": [
+    {
+      "key": "20261122-085301Z",
+      "originalSha256": "55a97187c969d714733a616293ac9b63c833114b33603a7a410610b44a9674d7",
+      "visualSha256": "44da11a2c153f82129843f51e445a5181ffb4c98b6291d2550c80377a09763af",
+      "baselineSha256": "8cc44b2091643fb6565a4de4fb839f9288957da0f94dfa26b33c9e85e25da482",
+      "initialUnknown": 22,
+      "source": "https://live.ucv.co.jp/img/uedashi2.jpg",
+      "captureTimeUtc": "2026-11-22T08:53:01+00:00",
+      "elapsedSeconds": 12.34,
+      "metrics": {
+        "previousDecisionsPreserved": 73,
+        "initialUnknown": 22,
+        "visuallyVerifiableUnknown": 12,
+        "resolved": 4,
+        "vacant": 4,
+        "correct": 4,
+        "remaining": 18
+      },
+      "reviewChanges": [
+        {
+          "id": "U32",
+          "state": "vacant",
+          "visual": "vacant",
+          "outcome": "correct",
+          "evidence": "두 확대 영상에서 차량이 잡히지 않고, 칸의 세 구역 모두 빈 칸을 찍은 기준 사진의 노면과 일치합니다."
+        },
+        {
+          "id": "U33",
+          "state": "vacant",
+          "visual": "vacant",
+          "outcome": "correct",
+          "evidence": "두 확대 영상에서 차량이 잡히지 않고, 칸의 세 구역 모두 빈 칸을 찍은 기준 사진의 노면과 일치합니다."
+        },
+        {
+          "id": "U34",
+          "state": "vacant",
+          "visual": "vacant",
+          "outcome": "correct",
+          "evidence": "두 확대 영상에서 차량이 잡히지 않고, 칸의 세 구역 모두 빈 칸을 찍은 기준 사진의 노면과 일치합니다."
+        },
+        {
+          "id": "U35",
+          "state": "vacant",
+          "visual": "vacant",
+          "outcome": "correct",
+          "evidence": "두 확대 영상에서 차량이 잡히지 않고, 칸의 세 구역 모두 빈 칸을 찍은 기준 사진의 노면과 일치합니다."
+        }
+      ],
+      "initialUnknownLabels": {
+        "U32": {
+          "visual": "vacant",
+          "after": "vacant"
+        },
+        "U33": {
+          "visual": "vacant",
+          "after": "vacant"
+        },
+        "U34": {
+          "visual": "vacant",
+          "after": "vacant"
+        },
+        "U35": {
+          "visual": "vacant",
+          "after": "vacant"
+        },
+        "U36": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U43": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U44": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U47": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U48": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U50": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U51": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U56": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U58": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U60": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U61": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U62": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U68": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U72": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U76": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U78": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U82": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U83": {
+          "visual": "occupied",
+          "after": "unknown"
+        }
+      }
+    },
+    {
+      "key": "20261122-085602Z",
+      "originalSha256": "10b260e1e71536bc025444b9510ffebe484a57d1a23a284f333a5dd53cc13876",
+      "visualSha256": "b062188db729206af21fc5721bef7fac20adefdfb0e844a1f12daf3c044afbc2",
+      "baselineSha256": "cac6ecc51de0ef0d16f9272e8088e4ba09e811ab5a8e7bd83b8a87ac24587a5a",
+      "initialUnknown": 21,
+      "source": "https://live.ucv.co.jp/img/uedashi2.jpg",
+      "captureTimeUtc": "2026-11-22T08:56:02+00:00",
+      "elapsedSeconds": 24.78,
+      "metrics": {
+        "previousDecisionsPreserved": 74,
+        "initialUnknown": 21,
+        "visuallyVerifiableUnknown": 11,
+        "resolved": 3,
+        "vacant": 3,
+        "correct": 3,
+        "remaining": 18
+      },
+      "reviewChanges": [
+        {
+          "id": "U33",
+          "state": "vacant",
+          "visual": "vacant",
+          "outcome": "correct",
+          "evidence": "두 확대 영상에서 차량이 잡히지 않고, 칸의 세 구역 모두 빈 칸을 찍은 기준 사진의 노면과 일치합니다."
+        },
+        {
+          "id": "U34",
+          "state": "vacant",
+          "visual": "vacant",
+          "outcome": "correct",
+          "evidence": "두 확대 영상에서 차량이 잡히지 않고, 칸의 세 구역 모두 빈 칸을 찍은 기준 사진의 노면과 일치합니다."
+        },
+        {
+          "id": "U35",
+          "state": "vacant",
+          "visual": "vacant",
+          "outcome": "correct",
+          "evidence": "두 확대 영상에서 차량이 잡히지 않고, 칸의 세 구역 모두 빈 칸을 찍은 기준 사진의 노면과 일치합니다."
+        }
+      ],
+      "initialUnknownLabels": {
+        "U33": {
+          "visual": "vacant",
+          "after": "vacant"
+        },
+        "U34": {
+          "visual": "vacant",
+          "after": "vacant"
+        },
+        "U35": {
+          "visual": "vacant",
+          "after": "vacant"
+        },
+        "U36": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U40": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U43": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U44": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U45": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U47": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U48": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U50": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U51": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U56": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U58": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U59": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U60": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U61": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U76": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U77": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U82": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U83": {
+          "visual": "occupied",
+          "after": "unknown"
+        }
+      }
+    },
+    {
+      "key": "20260609015644",
+      "originalSha256": "7e88bd96ad508c19168868639ae88fc7e2806713dad4f4b2133a8116f0b834f7",
+      "visualSha256": "790ab46475819809349dca14b3b62f096ceeb89ec522327e81ee4dbc27ca3546",
+      "baselineSha256": "3080703677f0107c86aaafa13c1718faf97b2fdbb71d8adae3c142c5ffdb5d12",
+      "initialUnknown": 25,
+      "source": "https://web.archive.org/web/20260609015644id_/https://live.ucv.co.jp/img/uedashi2.jpg",
+      "captureTimeUtc": "2026-06-09T01:56:00+00:00",
+      "elapsedSeconds": 40.25,
+      "metrics": {
+        "previousDecisionsPreserved": 70,
+        "initialUnknown": 25,
+        "visuallyVerifiableUnknown": 7,
+        "remaining": 25
+      },
+      "reviewChanges": [],
+      "initialUnknownLabels": {
+        "U17": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U28": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U30": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U33": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U34": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U35": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U36": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U38": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U39": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U46": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U47": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U49": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U50": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U51": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U54": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U56": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U59": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U61": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U63": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U73": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U78": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U80": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U81": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U84": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U88": {
+          "visual": "vacant",
+          "after": "unknown"
+        }
+      }
+    },
+    {
+      "key": "20240421230447",
+      "originalSha256": "bf352dece31d83c852dce0dfc279176b848d9772cacfc97e646e7e4e92c49f2f",
+      "visualSha256": "9a9155117231b5fba34665937c30ac5160a3a1b70224093821a771a7e61cc423",
+      "baselineSha256": "726f4b3b988d7a182d98fed6d638b99a1eafd1e20b8607bb18da5c7ca68a29b7",
+      "initialUnknown": 18,
+      "source": "https://web.archive.org/web/20240421230447id_/http://www2.ueda.ne.jp/~live_2/docs/uedashi.jpg",
+      "captureTimeUtc": "2024-04-21T23:04:47+00:00",
+      "elapsedSeconds": 15.58,
+      "metrics": {
+        "previousDecisionsPreserved": 77,
+        "initialUnknown": 18,
+        "visuallyVerifiableUnknown": 13,
+        "remaining": 18
+      },
+      "reviewChanges": [],
+      "initialUnknownLabels": {
+        "U33": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U34": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U35": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U36": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U48": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U49": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U50": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U51": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U61": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U62": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U74": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U76": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U78": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U80": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U82": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U83": {
+          "visual": "vacant",
+          "after": "unknown"
+        },
+        "U84": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U86": {
+          "visual": "unclear",
+          "after": "unknown"
+        }
+      }
+    },
+    {
+      "key": "20260905015133",
+      "originalSha256": "d9ae40f2eab4e24a9679d1265458ad7f061d1e4fe31ff8278d4773d78d612327",
+      "visualSha256": "e99331cc08cc1520e1087901b2021c912f6b5b33a299a7cc7e3518c6a37b2cfe",
+      "baselineSha256": "e901223086bf918cfda36b68e0594351dfa24dd06883ef34b83f6aecff054575",
+      "initialUnknown": 36,
+      "source": "https://web.archive.org/web/20260905015133id_/https://live.ucv.co.jp/img/uedashi2.jpg",
+      "captureTimeUtc": "2026-09-05T01:51:33+00:00",
+      "elapsedSeconds": 31.9,
+      "metrics": {
+        "previousDecisionsPreserved": 59,
+        "initialUnknown": 36,
+        "visuallyVerifiableUnknown": 11,
+        "remaining": 36
+      },
+      "reviewChanges": [],
+      "initialUnknownLabels": {
+        "U11": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U24": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U26": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U27": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U30": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U31": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U32": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U33": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U34": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U35": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U36": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U38": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U41": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U43": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U44": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U45": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U46": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U47": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U48": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U49": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U50": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U51": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U54": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U56": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U58": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U59": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U61": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U67": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U69": {
+          "visual": "occupied",
+          "after": "unknown"
+        },
+        "U72": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U73": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U78": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U81": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U84": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U86": {
+          "visual": "unclear",
+          "after": "unknown"
+        },
+        "U88": {
+          "visual": "vacant",
+          "after": "unknown"
+        }
+      }
+    }
+  ],
+  "totals": {
+    "initialUnknown": 122,
+    "visuallyVerifiableUnknown": 54,
+    "resolved": 7,
+    "vacant": 7,
+    "occupied": 0,
+    "correct": 7,
+    "falseVacant": 0,
+    "falseOccupied": 0,
+    "unclear": 0,
+    "unreviewed": 0,
+    "remaining": 115,
+    "previousDecisionsPreserved": 353
+  }
+}

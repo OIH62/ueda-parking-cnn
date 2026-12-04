@@ -1,0 +1,2427 @@
+{
+  "camera": "https://live.ucv.co.jp/img/uedashi2.jpg",
+  "method": "Same original JPEG and ground-space geometry through the full inference pipeline before and after, no model outputs used to label these frames. The two evening frames have the original blind labels. Geometry-only row and corner markings aided visual inspection of a separate busy daylight frame. All 95 polygons evaluated. Scoring uses only visually decidable labels; unknown and formerly excluded outcomes both count as abstentions for decidable labels.",
+  "limitations": "Five images of the same camera, two from three minutes apart showing mostly the same vehicles. These are bay observations across frames, not independent vehicles. Unclear human labels do not contribute to accuracy. Partial-view vacancy shows evidence from the visible patch only.",
+  "beforeInferenceCodeSha256": "081499f90dc67901ea4c969100e935ea474f55e0673167a50afeb1edda4d0b55",
+  "beforeLayoutSha256": "8b33ca07b481022ddab01b1160190d60a963c5e34c3dc194729e73ddb050f2ee",
+  "afterFileSha256": {
+    "src/ueda_model.py": "57baacc4bd36b64796089ac3deb64f86b525d155442464c146c56a6fc820cfec",
+    "src/edge_bay.py": "3d9b130845af0474b73869846644123b0d11b9f429ac353a7779319237efb40d",
+    "src/pavement.py": "2038621fd6c683eeb678e662cb0a679eba7929e170b71cafb5ae9c95bd9cbbfa",
+    "src/archive_layout.py": "03b40c5b3037f9b3f694abf544999ac0c67cb279fb273b21c8f63a058e325ee5",
+    "data/ueda-layout.json": "4e2d48ac0555be1127a6c3286a2accc6f7c4581c94ce125f11be42b8d22ec7b7",
+    "model/ueda-u95-mark.png": "1351aa32f3fc0a96a9024710ebc305d5c72f28d1f8d0ba80ee4c587932389bc3",
+    "model/ueda-yolox-LICENSE.txt": "0ec3668d3274bcf29e8a29e9576d5a2cd96fc78d3c5bec4387355a796e5d9088",
+    "model/ueda-yolox-source.txt": "cfe920ffc4bd75e2b4504809ddc450b83e9bb0ccc1126c1d8fd88cbb2750a3cf",
+    "model/ueda-yolox.onnx": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063"
+  },
+  "frames": [
+    {
+      "key": "20261122-085301Z",
+      "time": "2026-11-22T08:53:01+00:00",
+      "source": "https://live.ucv.co.jp/img/uedashi2.jpg",
+      "U95Review": "Original blind label was unclear. Enlarged edge shows part of the white ground symbol and a dark obstruction at the right edge. Retained original label.",
+      "sha256": "55a97187c969d714733a616293ac9b63c833114b33603a7a410610b44a9674d7",
+      "labelsLockedUtc": "2026-11-22T09:06:15.545723+00:00",
+      "visualLabelsSha256": "44da11a2c153f82129843f51e445a5181ffb4c98b6291d2550c80377a09763af",
+      "U95": {
+        "before": {
+          "state": "unobservable",
+          "reason": "카메라 오른쪽 경계에서 칸 대부분이 잘려 차량 유무를 확인할 수 없습니다.",
+          "vehicleScore": null
+        },
+        "after": {
+          "state": "vacant",
+          "reason": "오른쪽에 남아 있는 바닥 표식의 획이 보여 빈자리로 판정했습니다.",
+          "vehicleScore": null,
+          "vehicleBox": null,
+          "markCorrelation": 0.922,
+          "markBox": [
+            1883,
+            730,
+            1903,
+            748
+          ]
+        }
+      },
+      "summary": {
+        "before": {
+          "correct": 58,
+          "falseVacant": 1,
+          "falseOccupied": 0,
+          "abstained": 14,
+          "visuallyUnclear": 22
+        },
+        "after": {
+          "correct": 57,
+          "falseVacant": 1,
+          "falseOccupied": 2,
+          "abstained": 13,
+          "visuallyUnclear": 22
+        }
+      },
+      "bays": [
+        {
+          "id": "U01",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U02",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U03",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U04",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U05",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U06",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U07",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U08",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U09",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U10",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U11",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U12",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U13",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U14",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U15",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U16",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U17",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U18",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U19",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U20",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U21",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U22",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U23",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U24",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U25",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U26",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U27",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U28",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U29",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U30",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U31",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U32",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U33",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U34",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U35",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U36",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U37",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U38",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U39",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U40",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U41",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U42",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U43",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U44",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U45",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U46",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U47",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U48",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U49",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U50",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U51",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U52",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U53",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U54",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U55",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U56",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U57",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U58",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U59",
+          "visual": "occupied",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U60",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U61",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U62",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U63",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U64",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U65",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U66",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U67",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U68",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U69",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U70",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U71",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U72",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U73",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U74",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U75",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U76",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U77",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "occupied"
+        },
+        {
+          "id": "U78",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "unknown"
+        },
+        {
+          "id": "U79",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U80",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U81",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U82",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U83",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U84",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U85",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U86",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U87",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U88",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U89",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U90",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U91",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U92",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U93",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U94",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U95",
+          "visual": "unclear",
+          "before": "unobservable",
+          "after": "vacant"
+        }
+      ]
+    },
+    {
+      "key": "20261122-085602Z",
+      "time": "2026-11-22T08:56:02+00:00",
+      "source": "https://live.ucv.co.jp/img/uedashi2.jpg",
+      "U95Review": "Original blind label was unclear. Enlarged edge shows part of the white ground symbol and a dark obstruction at the right edge. Retained original label.",
+      "sha256": "10b260e1e71536bc025444b9510ffebe484a57d1a23a284f333a5dd53cc13876",
+      "labelsLockedUtc": "2026-11-22T09:06:15.574145+00:00",
+      "visualLabelsSha256": "b062188db729206af21fc5721bef7fac20adefdfb0e844a1f12daf3c044afbc2",
+      "U95": {
+        "before": {
+          "state": "unobservable",
+          "reason": "카메라 오른쪽 경계에서 칸 대부분이 잘려 차량 유무를 확인할 수 없습니다.",
+          "vehicleScore": null
+        },
+        "after": {
+          "state": "vacant",
+          "reason": "오른쪽에 남아 있는 바닥 표식의 획이 보여 빈자리로 판정했습니다.",
+          "vehicleScore": null,
+          "vehicleBox": null,
+          "markCorrelation": 0.918,
+          "markBox": [
+            1883,
+            730,
+            1903,
+            748
+          ]
+        }
+      },
+      "summary": {
+        "before": {
+          "correct": 59,
+          "falseVacant": 1,
+          "falseOccupied": 0,
+          "abstained": 13,
+          "visuallyUnclear": 22
+        },
+        "after": {
+          "correct": 61,
+          "falseVacant": 0,
+          "falseOccupied": 0,
+          "abstained": 12,
+          "visuallyUnclear": 22
+        }
+      },
+      "bays": [
+        {
+          "id": "U01",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U02",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U03",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U04",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U05",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U06",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U07",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U08",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U09",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U10",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U11",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U12",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U13",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U14",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U15",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U16",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U17",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U18",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U19",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U20",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U21",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U22",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U23",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U24",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U25",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U26",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U27",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U28",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U29",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U30",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U31",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U32",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "vacant"
+        },
+        {
+          "id": "U33",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U34",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U35",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U36",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U37",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U38",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U39",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U40",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U41",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U42",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U43",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U44",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U45",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U46",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U47",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U48",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U49",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U50",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U51",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U52",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U53",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U54",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U55",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U56",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U57",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U58",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U59",
+          "visual": "occupied",
+          "before": "vacant",
+          "after": "unknown"
+        },
+        {
+          "id": "U60",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U61",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U62",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U63",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U64",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U65",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U66",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U67",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U68",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U69",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U70",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U71",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U72",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U73",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U74",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U75",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U76",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U77",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "unknown"
+        },
+        {
+          "id": "U78",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U79",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U80",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U81",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U82",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U83",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U84",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U85",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U86",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U87",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U88",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U89",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U90",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U91",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U92",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U93",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U94",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U95",
+          "visual": "unclear",
+          "before": "unobservable",
+          "after": "vacant"
+        }
+      ]
+    },
+    {
+      "key": "20260609015644",
+      "time": "2026-06-09T01:56:00+00:00",
+      "source": "https://web.archive.org/web/20260609015644id_/https://live.ucv.co.jp/img/uedashi2.jpg",
+      "registrationMedianErrorPx": 0.632,
+      "U95Review": "Vehicle hood, windshield and front bumper visible within the partially cropped building-side bay.",
+      "sha256": "7e88bd96ad508c19168868639ae88fc7e2806713dad4f4b2133a8116f0b834f7",
+      "labelsLockedUtc": "2026-11-22T10:13:40.441784+00:00",
+      "visualLabelsSha256": "790ab46475819809349dca14b3b62f096ceeb89ec522327e81ee4dbc27ca3546",
+      "U95": {
+        "before": {
+          "state": "unobservable",
+          "reason": "카메라 오른쪽 경계에서 칸 대부분이 잘려 차량 유무를 확인할 수 없습니다.",
+          "vehicleScore": 0.8157
+        },
+        "after": {
+          "state": "occupied",
+          "reason": "차량 검출 상자가 바닥 표식 위치를 덮고 차체 하단도 이 칸에 걸립니다.",
+          "vehicleScore": 0.8157,
+          "vehicleBox": [
+            1860,
+            679,
+            1920,
+            749
+          ],
+          "markCorrelation": 0.368,
+          "markBox": null
+        }
+      },
+      "summary": {
+        "before": {
+          "correct": 50,
+          "falseVacant": 1,
+          "falseOccupied": 2,
+          "abstained": 6,
+          "visuallyUnclear": 36
+        },
+        "after": {
+          "correct": 50,
+          "falseVacant": 0,
+          "falseOccupied": 2,
+          "abstained": 7,
+          "visuallyUnclear": 36
+        }
+      },
+      "bays": [
+        {
+          "id": "U01",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U02",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U03",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U04",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U05",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U06",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U07",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U08",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U09",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U10",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U11",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U12",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U13",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U14",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U15",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U16",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U17",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "unknown"
+        },
+        {
+          "id": "U18",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U19",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U20",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U21",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U22",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U23",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U24",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U25",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U26",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U27",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U28",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "unknown"
+        },
+        {
+          "id": "U29",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U30",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U31",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U32",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U33",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U34",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U35",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U36",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U37",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U38",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U39",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U40",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U41",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U42",
+          "visual": "occupied",
+          "before": "vacant",
+          "after": "occupied"
+        },
+        {
+          "id": "U43",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U44",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U45",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U46",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U47",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "unknown"
+        },
+        {
+          "id": "U48",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U49",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U50",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U51",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U52",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U53",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U54",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "unknown"
+        },
+        {
+          "id": "U55",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U56",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U57",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U58",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U59",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "unknown"
+        },
+        {
+          "id": "U60",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U61",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "unknown"
+        },
+        {
+          "id": "U62",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U63",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "unknown"
+        },
+        {
+          "id": "U64",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U65",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U66",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U67",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U68",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U69",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U70",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U71",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U72",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U73",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U74",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U75",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U76",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U77",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U78",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U79",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U80",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U81",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U82",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U83",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U84",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U85",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U86",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U87",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U88",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U89",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U90",
+          "visual": "vacant",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U91",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U92",
+          "visual": "vacant",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U93",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U94",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U95",
+          "visual": "occupied",
+          "before": "unobservable",
+          "after": "occupied"
+        }
+      ]
+    },
+    {
+      "key": "20240421230447",
+      "archiveTimeUtc": "2024-04-21T23:04:47+00:00",
+      "source": "https://web.archive.org/web/20240421230447id_/http://www2.ueda.ne.jp/~live_2/docs/uedashi.jpg",
+      "registrationMedianErrorPx": 0.797,
+      "U95Review": "All painted ground of U95 is visible, including its four white pictograms and clear space in front.",
+      "sample": "Every fifth bay from the near end of each of the seven rows, including the final bay of every row, using fixed live geometry. Same 27 IDs for both dates. The remaining bays are unreviewed, not unclear.",
+      "sha256": "bf352dece31d83c852dce0dfc279176b848d9772cacfc97e646e7e4e92c49f2f",
+      "labelsLockedUtc": "2026-11-22T10:17:18.354181+00:00",
+      "visualLabelsSha256": "9a9155117231b5fba34665937c30ac5160a3a1b70224093821a771a7e61cc423",
+      "U95": {
+        "before": {
+          "state": "unobservable",
+          "reason": "카메라 오른쪽 경계에서 칸 대부분이 잘려 차량 유무를 확인할 수 없습니다.",
+          "vehicleScore": null
+        },
+        "after": {
+          "state": "vacant",
+          "reason": "오른쪽에 남아 있는 바닥 표식의 획이 보여 빈자리로 판정했습니다.",
+          "vehicleScore": null,
+          "vehicleBox": null,
+          "markCorrelation": 0.876,
+          "markBox": [
+            1852,
+            733,
+            1873,
+            751
+          ]
+        }
+      },
+      "summary": {
+        "before": {
+          "correct": 18,
+          "falseVacant": 1,
+          "falseOccupied": 0,
+          "abstained": 5,
+          "visuallyUnclear": 3
+        },
+        "after": {
+          "correct": 19,
+          "falseVacant": 0,
+          "falseOccupied": 0,
+          "abstained": 5,
+          "visuallyUnclear": 3
+        }
+      },
+      "bays": [
+        {
+          "id": "U01",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U06",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U27",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U32",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U36",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U07",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U37",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U42",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U47",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U51",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U12",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U17",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U55",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U60",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U62",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U19",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U64",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U69",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U74",
+          "visual": "occupied",
+          "before": "vacant",
+          "after": "unknown"
+        },
+        {
+          "id": "U76",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U77",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U82",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U87",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U92",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U88",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U95",
+          "visual": "vacant",
+          "before": "unobservable",
+          "after": "vacant"
+        },
+        {
+          "id": "U93",
+          "visual": "unclear",
+          "before": "vacant",
+          "after": "vacant"
+        }
+      ]
+    },
+    {
+      "key": "20260905015133",
+      "archiveTimeUtc": "2026-09-05T01:51:33+00:00",
+      "source": "https://web.archive.org/web/20260905015133id_/https://live.ucv.co.jp/img/uedashi2.jpg",
+      "registrationMedianErrorPx": 0.485,
+      "U95Review": "Exposed painted ground and the space in front of U95 are visible in shadow. A dark obstruction at the extreme right does not conceal the visible empty standing area.",
+      "sample": "Every fifth bay from the near end of each of the seven rows, including the final bay of every row, using fixed live geometry. Same 27 IDs for both dates. The remaining bays are unreviewed, not unclear.",
+      "sha256": "d9ae40f2eab4e24a9679d1265458ad7f061d1e4fe31ff8278d4773d78d612327",
+      "labelsLockedUtc": "2026-11-22T10:17:18.388162+00:00",
+      "visualLabelsSha256": "e99331cc08cc1520e1087901b2021c912f6b5b33a299a7cc7e3518c6a37b2cfe",
+      "U95": {
+        "before": {
+          "state": "unobservable",
+          "reason": "카메라 오른쪽 경계에서 칸 대부분이 잘려 차량 유무를 확인할 수 없습니다.",
+          "vehicleScore": null
+        },
+        "after": {
+          "state": "vacant",
+          "reason": "오른쪽에 남아 있는 바닥 표식의 획이 보여 빈자리로 판정했습니다.",
+          "vehicleScore": null,
+          "vehicleBox": null,
+          "markCorrelation": 0.821,
+          "markBox": [
+            1884,
+            735,
+            1904,
+            753
+          ]
+        }
+      },
+      "summary": {
+        "before": {
+          "correct": 11,
+          "falseVacant": 0,
+          "falseOccupied": 0,
+          "abstained": 8,
+          "visuallyUnclear": 8
+        },
+        "after": {
+          "correct": 15,
+          "falseVacant": 0,
+          "falseOccupied": 0,
+          "abstained": 4,
+          "visuallyUnclear": 8
+        }
+      },
+      "bays": [
+        {
+          "id": "U01",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U06",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U27",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U32",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U36",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U07",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U37",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U42",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U47",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U51",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U12",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U17",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U55",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U60",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U62",
+          "visual": "unclear",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U19",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U64",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U69",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U74",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U76",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U77",
+          "visual": "occupied",
+          "before": "occupied",
+          "after": "occupied"
+        },
+        {
+          "id": "U82",
+          "visual": "occupied",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U87",
+          "visual": "unclear",
+          "before": "unknown",
+          "after": "occupied"
+        },
+        {
+          "id": "U92",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        },
+        {
+          "id": "U88",
+          "visual": "vacant",
+          "before": "unknown",
+          "after": "unknown"
+        },
+        {
+          "id": "U95",
+          "visual": "vacant",
+          "before": "unobservable",
+          "after": "vacant"
+        },
+        {
+          "id": "U93",
+          "visual": "vacant",
+          "before": "vacant",
+          "after": "vacant"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "before": {
+      "correct": 196,
+      "falseVacant": 4,
+      "falseOccupied": 2,
+      "abstained": 46,
+      "visuallyUnclear": 91
+    },
+    "after": {
+      "correct": 202,
+      "falseVacant": 1,
+      "falseOccupied": 4,
+      "abstained": 41,
+      "visuallyUnclear": 91
+    }
+  },
+  "coreThreeFrames": {
+    "before": {
+      "correct": 167,
+      "falseVacant": 3,
+      "falseOccupied": 2,
+      "abstained": 33,
+      "visuallyUnclear": 80
+    },
+    "after": {
+      "correct": 168,
+      "falseVacant": 1,
+      "falseOccupied": 4,
+      "abstained": 32,
+      "visuallyUnclear": 80
+    }
+  },
+  "twoSupplementalFrames": {
+    "before": {
+      "correct": 29,
+      "falseVacant": 1,
+      "falseOccupied": 0,
+      "abstained": 13,
+      "visuallyUnclear": 11
+    },
+    "after": {
+      "correct": 34,
+      "falseVacant": 0,
+      "falseOccupied": 0,
+      "abstained": 9,
+      "visuallyUnclear": 11
+    }
+  },
+  "partialBayU95": {
+    "before": {
+      "correct": 0,
+      "falseVacant": 0,
+      "falseOccupied": 0,
+      "abstained": 3,
+      "visuallyUnclear": 2
+    },
+    "after": {
+      "correct": 3,
+      "falseVacant": 0,
+      "falseOccupied": 0,
+      "abstained": 0,
+      "visuallyUnclear": 2
+    }
+  },
+  "otherBays": {
+    "before": {
+      "correct": 196,
+      "falseVacant": 4,
+      "falseOccupied": 2,
+      "abstained": 43,
+      "visuallyUnclear": 89
+    },
+    "after": {
+      "correct": 199,
+      "falseVacant": 1,
+      "falseOccupied": 4,
+      "abstained": 41,
+      "visuallyUnclear": 89
+    }
+  },
+  "transitionsOnVerifiable": [
+    {
+      "before": "abstained",
+      "after": "abstained",
+      "observations": 33
+    },
+    {
+      "before": "abstained",
+      "after": "correct",
+      "observations": 12
+    },
+    {
+      "before": "abstained",
+      "after": "falseOccupied",
+      "observations": 1
+    },
+    {
+      "before": "correct",
+      "after": "abstained",
+      "observations": 6
+    },
+    {
+      "before": "correct",
+      "after": "correct",
+      "observations": 189
+    },
+    {
+      "before": "correct",
+      "after": "falseOccupied",
+      "observations": 1
+    },
+    {
+      "before": "falseOccupied",
+      "after": "falseOccupied",
+      "observations": 2
+    },
+    {
+      "before": "falseVacant",
+      "after": "abstained",
+      "observations": 2
+    },
+    {
+      "before": "falseVacant",
+      "after": "correct",
+      "observations": 1
+    },
+    {
+      "before": "falseVacant",
+      "after": "falseVacant",
+      "observations": 1
+    }
+  ],
+  "visuallyVerifiable": 248
+}

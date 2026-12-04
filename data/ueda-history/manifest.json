@@ -1,0 +1,103 @@
+{
+  "source": "https://live.ucv.co.jp/parking.html",
+  "frames": [
+    {
+      "id": "morning",
+      "file": "morning.jpg",
+      "period": "아침",
+      "sourceModified": "2026-05-10T00:35:00+00:00",
+      "timeLabel": "5월 10일 09:35",
+      "sourceUrl": "https://live.ucv.co.jp/img/uedashi2.jpg",
+      "sha256": "45640c70610a12f646b7bf83771aa0d0b1bdeaf50daffa0274a82ad31ee71142",
+      "view": {
+        "width": 1920,
+        "height": 1080,
+        "liveToPhoto": [
+          [
+            1.022590763358,
+            0.000265348543,
+            -49.776331767645
+          ],
+          [
+            0.001140000448,
+            1.027481936916,
+            -20.290562536401
+          ],
+          [
+            1.004208e-06,
+            -5.60093e-07,
+            1.0
+          ]
+        ]
+      },
+      "landmarkInliers": 103,
+      "medianLandmarkErrorPx": 0.585,
+      "archiveUrl": "https://web.archive.org/web/20260510003511id_/https://live.ucv.co.jp/img/uedashi2.jpg"
+    },
+    {
+      "id": "day",
+      "file": "day.jpg",
+      "period": "낮",
+      "sourceModified": null,
+      "timeLabel": "운영사 공개 사진 · 촬영 시각 미공개",
+      "sourceUrl": "https://live.ucv.co.jp/image/2025/ai-alert.jpg",
+      "sha256": "57255a8f4236963e57b60e616df835eaebdd2bdce831c77ae64ca6267828777c",
+      "view": {
+        "width": 1920,
+        "height": 1080,
+        "liveToPhoto": [
+          [
+            1.019673255081,
+            -0.0043772046,
+            -46.881802522006
+          ],
+          [
+            0.005504849423,
+            1.027956669002,
+            -21.371420548492
+          ],
+          [
+            -1.65163e-07,
+            -9.32493e-07,
+            1.0
+          ]
+        ]
+      },
+      "landmarkInliers": 78,
+      "medianLandmarkErrorPx": 0.556
+    },
+    {
+      "id": "night",
+      "file": "night.jpg",
+      "period": "밤",
+      "sourceModified": "2026-07-20T14:21:00+00:00",
+      "timeLabel": "7월 20일 23:21",
+      "sourceUrl": "https://live.ucv.co.jp/img/uedashi2.jpg",
+      "sha256": "dce37ad88b169b92c4a0578edf6e32f7fc61fd9aab9073709c54f34fca0f6eac",
+      "view": {
+        "width": 1920,
+        "height": 1080,
+        "liveToPhoto": [
+          [
+            1.020396262271,
+            -0.00600857051,
+            -46.860123181455
+          ],
+          [
+            8.9960113e-05,
+            1.018348769779,
+            -14.906879264303
+          ],
+          [
+            2.117514e-06,
+            -7.677725e-06,
+            1.0
+          ]
+        ]
+      },
+      "landmarkInliers": 731,
+      "medianLandmarkErrorPx": 0.821,
+      "archiveUrl": "https://web.archive.org/web/20260720142129id_/https://live.ucv.co.jp/img/uedashi2.jpg"
+    }
+  ]
+}
