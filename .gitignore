@@ -2,3 +2,9 @@ __pycache__/
 *.py[cod]
 .venv/
 ~$*
+/slides/*.pptx
+/slides/*.pdf
+/video/script.txt
+/video/script.srt
+/TP계획서_*.docx
+/TP계획서_*.pdf
